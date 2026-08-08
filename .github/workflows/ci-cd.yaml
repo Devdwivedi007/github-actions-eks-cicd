@@ -1,0 +1,20 @@
+name: First GitHub Actions Workflow
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  hello:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Say Hello
+        run: echo "Hello DevOps! GitHub Actions is working."
+
+      - name: Show current directory
+        run: pwd
+
+      - name: Show files
+        run: ls -la
